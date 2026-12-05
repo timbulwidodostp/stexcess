@@ -2,4 +2,4 @@
 1
 2
 3
-p dea Data envelopment analysis
+p stexcess Estimation of a flexible parametric excess hazard model with a modelled expected rate Use stexcess With STATA 19
