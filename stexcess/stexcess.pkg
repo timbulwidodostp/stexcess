@@ -1,4 +1,21 @@
-D 'DEA': Data envelopment analysis
+D 'stexcess': Estimation of a flexible parametric excess hazard model with a modelled expected rate Use stexcess With STATA 19
 D
-F dea.ado
-F dea.sthlp
+F exptorcs.ado
+F exptorcs.sthlp
+F lmerlin.mlib
+F merlin.ado
+F merlin.sthlp
+F merlin_estimation.sthlp
+F merlin_model_options.sthlp
+F merlin_models.sthlp
+F merlin_p.ado
+F merlin_parse.ado
+F merlin_postestimation.sthlp
+F merlin_reporting.sthlp
+F merlin_user.sthlp
+F stexcess.ado
+F stexcess.sthlp
+F stexcess_postestimation.sthlp
+F stmerlin.ado
+F stmerlin.sthlp
+F stmerlin_postestimation.sthlp
